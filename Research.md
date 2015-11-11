@@ -5,5 +5,5 @@ http://www.w3schools.com/html/html5_webstorage.asp
 How to make native apps from the web app base  
 https://cordova.apache.org/
 
-How to make available offline
+How to make available offline  
 http://www.w3schools.com/html/html5_app_cache.asp
